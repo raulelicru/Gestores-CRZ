@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Gestores CRZ">
+  <rect width="512" height="512" rx="96" fill="#0f766e" />
+  <path
+    fill="#f8fafc"
+    d="M256 96c-61.9 0-112 50.1-112 112 0 78 112 208 112 208s112-130 112-208c0-61.9-50.1-112-112-112zm0 156c-24.3 0-44-19.7-44-44s19.7-44 44-44 44 19.7 44 44-19.7 44-44 44z"
+  />
+</svg>
